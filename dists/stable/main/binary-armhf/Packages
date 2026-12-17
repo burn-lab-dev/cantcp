@@ -1,12 +1,12 @@
 Package: cantcp-cli
-Version: 0.1.3
+Version: 0.1.4
 Architecture: armhf
 Maintainer: Stepanov Mikhail <stepanov.mikhail.y@gmail.com>
-Filename: pool/main/c/cantcp-cli/cantcp-cli_0.1.3_armhf.deb
-Size: 2191392
-MD5sum: ad7f76b8577cd4ec598a688f67372fbf
-SHA1: 63298664cda5b50370933c1e865241cc79929a7f
-SHA256: 961d6c59803324cb0791a7822ac147d781dd8984a5dd701d3bc75aa885b1e170
+Filename: pool/main/c/cantcp-cli/cantcp-cli_0.1.4_armhf.deb
+Size: 2196510
+MD5sum: ee0316e22c6096f8e2e417a13cbb340f
+SHA1: 7bfcf28b6a4c89db5a07001deee1a31d01025382
+SHA256: d509ebfd58f5141584584c0fdb79890a2fe78ea5b7c44e645e6c7782248091ff
 Section: net
 Priority: optional
 Homepage: https://github.com/burn-lab-dev/cantcp
@@ -19,15 +19,15 @@ Description: cantcp command-line client
  Developed by BURN-LAB: https://burn-lab.ru
 
 Package: cantcpd
-Version: 0.1.3
+Version: 0.1.4
 Architecture: armhf
 Maintainer: Stepanov Mikhail <stepanov.mikhail.y@gmail.com>
 Depends: adduser
-Filename: pool/main/c/cantcpd/cantcpd_0.1.3_armhf.deb
-Size: 2246968
-MD5sum: 7f7fe817b49f65de70ad678982e962e0
-SHA1: 109f55db98a2e1847adda69cbec8a157933a5952
-SHA256: 1718d0d9008658eb4ce5518c63fd1c607139c77833b39a86489db940f2b63c6d
+Filename: pool/main/c/cantcpd/cantcpd_0.1.4_armhf.deb
+Size: 2254750
+MD5sum: d0d889f04fd93c5f069f7cabbd9b3cb8
+SHA1: f556ced634c184d086bd407ca0d6043f3f2c30ca
+SHA256: 43d921b48215d4942d5cd65c1c2a2195150024f7f8b299000242b70700d16809
 Section: net
 Priority: optional
 Homepage: https://github.com/burn-lab-dev/cantcp
