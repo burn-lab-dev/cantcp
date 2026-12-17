@@ -7,6 +7,17 @@ v1.0.0 the command line, the configuration and the JSON API may change.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-17
+
+### Security
+
+- the binaries are built with Go 1.26.12, which fixes three `net/http`
+  advisories in the standard library: GO-2026-7049 (HTTPS proxy HTTP/2
+  connections pooled under the target authority), GO-2026-7051 (excessive
+  CPU consumption in IDNA processing) and GO-2026-7052 (excessive CPU usage
+  in `ReverseProxy` when forwarding many trailers). The CI vulnerability
+  gate and the release build share the patched pin.
+
 ## [0.1.3] - 2026-11-12
 
 ### Security
